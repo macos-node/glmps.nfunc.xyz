@@ -18,7 +18,7 @@
 - `kind:7` — reactions
 - `kind:0` — profile lookup
 
-Owner = `nurture@fizx.uk` (`OWNER_NPUB` in `src/config.ts`). Owner-only publish; any signed-in user can react. **nginx vhost needs SPA fallback** for `/r/<naddr>` deep links.
+Owner = `nurture@nfunc.xyz` (`OWNER_NPUB` in `src/config.ts`). Owner-only publish; any signed-in user can react. **nginx vhost needs SPA fallback** for `/r/<naddr>` deep links.
 
 ## Develop
 
