@@ -44,13 +44,13 @@ carries the user, port and key.
 > so client-side routes resolve. A reference copy is in
 > `nginx-glmps.nfunc.xyz.conf`.
 
-## The three forks
+## The two forks
 
-glmps is published three times from three repos that differ only in a handful
-of per-site files: the coral one, the emerald one and this monochrome one.
-All three carry all three themes; tapping the `glmps` wordmark cycles them.
+glmps is published twice, from two repos that differ only in a handful of
+per-site files: the coral one and this monochrome one. An earlier emerald one
+is archived. Both carry all three themes; tapping the `glmps` wordmark cycles them.
 This fork's default is `mono`.
 
 ---
 
-_Sister repos: <https://github.com/macos-node/glmps.upleb.uk> · <https://github.com/adjmx/glmps.fizx.uk>_
+_Sister repo: <https://github.com/macos-node/glmps.upleb.uk> · archived: <https://github.com/adjmx/glmps.fizx.uk>_
